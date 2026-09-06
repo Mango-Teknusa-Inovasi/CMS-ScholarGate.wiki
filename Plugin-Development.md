@@ -83,9 +83,35 @@ Route::get('/ppdb/status', function () {
 
 ---
 
-## 🗄️ Migrasi Database Otomatis
+## 🗄️ Aturan Isolasi Database & Konvensi Prefix Tabel (Lepas-Pasang Aman)
 
-Tempatkan file migrasi di `database/migrations/`:
+CMS ScholarGate menerapkan prinsip isolasi data ketat seperti arsitektur WordPress / Laravel Packages untuk menjamin database inti tetap bersih, stabil, dan aman saat plugin dilepas-pasang.
+
+### 🛡️ Aturan Utama (Golden Rule)
+1. **DILARANG Mengubah Tabel Inti CMS**:
+   - Plugin **tidak boleh** memodifikasi tabel core (`articles`, `users`, `categories`, dll.) dengan menambahkan kolom baru.
+   - Penambahan kolom ke tabel inti menyebabkan skema kotor (*dirty schema*), menimbulkan konflik antar plugin, dan meninggalkan kolom zombie saat plugin dicopot.
+2. **WAJIB Menggunakan Prefix Tabel Plugin**:
+   - Seluruh tabel yang dibuat oleh plugin **wajib** diawali dengan nama slug plugin atau prefix unik, misalnya:
+     - Plugin `ppdb-online` $\to$ `ppdb_registrations`, `ppdb_documents`
+     - Plugin `elibrary` $\to$ `elibrary_books`, `elibrary_loans`
+   - Dengan prefix ini, seluruh tabel plugin terisolasi 100% dan zero-collision dengan core CMS.
+
+---
+
+### 🔄 Siklus Hidup Lepas-Pasang (Plugin Lifecycle)
+
+| Aksi | Status Database | Status Berkas & Rute | Kapan Digunakan |
+|---|---|---|---|
+| **Aktifkan (Activate)** | Tabel ber-prefix dibuat otomatis via `up()` migration | Rute, hook, dan controller aktif di memori | Saat modul ingin mulai digunakan sekolah |
+| **Nonaktifkan (Deactivate)** | **Tabel & data fisik tetap utuh** (*preserved*) | Rute, hook, dan controller diputus dari memori | Saat modul dihentikan sementara tanpa takut kehilangan data riwayat |
+| **Hapus Bersih (Uninstall/Delete)** | Seluruh tabel ber-prefix di-drop via `down()` migration | Berkas fisik `plugins/<slug>/` dan data DB dihapus bersih | Saat modul dicopot permanen dari sistem |
+
+---
+
+### 📝 Contoh File Migrasi Berstandar Isolasi
+
+Tempatkan file migrasi di `plugins/<slug>/database/migrations/`:
 ```php
 <?php
 
@@ -112,7 +138,6 @@ return new class extends Migration {
     }
 };
 ```
-Saat plugin diaktifkan dari Admin CMS, migrasi ini **otomatis dijalankan** oleh sistem.
 
 ---
 
