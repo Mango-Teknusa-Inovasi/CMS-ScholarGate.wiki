@@ -49,3 +49,11 @@ Demi keamanan institusi pengguna, mohon **tidak mempublikasikan celah keamanan s
 Kami menyambut baik kontribusi dari komunitas pengembang:
 - Silakan pelajari pedoman kontribusi di [CONTRIBUTING.md](https://github.com/Mango-Teknusa-Inovasi/CMS-ScholarGate/blob/main/CONTRIBUTING.md).
 - Fork repositori, buat feature branch baru, jalankan automated test (`php artisan test`), dan ajukan Pull Request.
+
+---
+
+## 💖 Donasi & Dukungan Komunitas
+
+Jika CMS ScholarGate memberikan manfaat bagi institusi Anda dan Anda ingin mendukung kelangsungan riset, pemeliharaan keamanan, serta pengembangan modul-modul open-source berikutnya:
+- **Tautan Donasi Resmi**: [donate.ppti.me](https://donate.ppti.me)
+
