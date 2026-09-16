@@ -30,21 +30,31 @@ Halaman ini merangkum kapabilitas utama portal publik dan dashboard administrato
 
 ## 🛡️ Enterprise Admin CMS
 
-### 1. Editor Artikel Lengkap (TipTap WYSIWYG)
-- Editor rich text canggih dengan dukungan formatting lengkap: headings, bold/italic/underline, highlight warna, alignment, blockquote, bullet/ordered list, tabel interaktif, penyematan YouTube, dan upload gambar otomatis.
-- Terintegrasi dengan **Universal AI Copilot** dan **Generator Artikel AI**.
+### 1. Editor Berita Lengkap (TipTap WYSIWYG) & AI Copilot
+- Ruang kerja penulisan profesional dengan dukungan formatting teks lengkap: headings, bold/italic/underline/strikethrough, highlight warna, alignment, blockquote, bullet/ordered list, tabel data interaktif, penyematan video YouTube responsif, dan pengunggahan gambar langsung.
+- Dilengkapi tombol **✨ Bantuan AI** untuk membuat draf baru, mengoreksi ejaan EYD V, memperluas poin kegiatan, meringkas laporan, hingga mengubah nada tulisan.
+- Terintegrasi langsung dengan tombol **✨ Tulis Artikel AI** untuk menyusun berita utuh dari poin kegiatan ringkas.
 
-### 2. Manajemen Kategori & Tag Cepat
+### 2. Pustaka Media Terpusat (*Reusable Media Library*)
+- Mencegah duplikasi file dan menghemat ruang penyimpanan server:
+  - **Pilih dari Pustaka Media**: Memilih langsung gambar atau foto yang pernah diunggah sebelumnya untuk dijadikan sampul artikel atau prestasi.
+  - **Unggah File Baru**: Mengunggah foto baru dengan kompresi otomatis ke format modern WebP dan validasi aspek rasio lanskap 16:9 / 16:10.
+
+### 3. Scraper Instagram Mandiri Bawaan Laravel (*Zero-Key Auto-Journalism*)
+- Menjembatani publikasi kegiatan media sosial ke website resmi tanpa batasan kuota pihak ketiga:
+  - **Bebas Kuota (Zero-Key)**: Berjalan langsung di dalam server Laravel tanpa mewajibkan API key berbayar seperti RapidAPI.
+  - **Arsitektur 4-Tier**: Mengombinasikan emulasi bot SSR, Native Web API dengan opsi cookie sesi, RapidAPI fallback, dan Meta oEmbed.
+  - **Ekstraksi Terarah**: Hanya mengambil media (foto tunggal, carousel multi-slide, reels) milik postingan terkait; menyaring keluar foto profil, akun kolaborator, dan postingan rekomendasi.
+  - **Optimasi WebP Otomatis**: Media otomatis diunduh, dikompresi ke WebP, dan didaftarkan ke Pustaka Media.
+  - **Draf Berita Jurnalistik Instan**: Menyusun naskah berita 5W+1H lengkap dengan pilihan gaya penulisan (*Berita Formal*, *Rilis Prestasi*, *Liputan Ekskul*), judul, excerpt, tag, dan metadata SEO/AEO.
+
+### 4. Manajemen Kategori & Tag Cepat
 - Membuat dan memilih kategori serta tag langsung dari dalam form artikel tanpa perlu berpindah halaman (*inline creation*).
 
-### 3. Otomasi Berita Instagram (Instagram Auto-Journalism)
-- Cukup masukkan tautan postingan atau carousel Instagram sekolah.
-- Sistem secara otomatis mengunduh gambar beresolusi tinggi, mengonversinya ke WebP, mendaftarkannya ke Media Library, dan menyusun draf berita jurnalistik lengkap beserta layout visual yang rapi.
+### 5. Editor Prestasi Berlayout Lebar (Wide Two-Column Layout)
+- Ruang kerja lebar menyerupai editor artikel, mempermudah penyusunan liputan lomba panjang beserta dokumentasi foto, badge peringkat juara, dan kutipan apresiasi.
 
-### 4. Editor Prestasi Berlayout Lebar (Wide Two-Column Layout)
-- Ruang kerja lebar menyerupai editor artikel, mempermudah penyusunan liputan lomba panjang beserta dokumentasi foto.
-
-### 5. Pengaturan Berbasis Tab (Tabbed Settings Hub)
+### 6. Pengaturan Berbasis Tab (Tabbed Settings Hub)
 - Pengaturan terbagi rapi ke dalam beberapa tab:
   - **Umum**: Identitas sekolah, kontak, jam operasional, alamat GEO maps.
   - **AI & RAG Intelligence**: OpenAI API key, pemilihan model, dan penyamaran nama brand AI.
@@ -54,6 +64,6 @@ Halaman ini merangkum kapabilitas utama portal publik dan dashboard administrato
   - **Cloud Backup**: Manajemen backup lokal dan Cloudflare R2.
   - **Maintenance**: Mode pemeliharaan sistem.
 
-### 6. Manajemen Pengguna & Hak Akses (RBAC)
+### 7. Manajemen Pengguna & Hak Akses (RBAC)
 - Pengelolaan pengguna dengan 3 tingkatan peran: `Admin`, `Editor`, dan `Member`.
 - Fitur pencarian live, generator kata sandi aman, aktivasi/penonaktifan akun, serta peningkatan/penurunan peran instan.
