@@ -67,9 +67,10 @@ Gunakan navigasi di bawah ini atau panel samping kanan untuk menjelajahi dokumen
 3. **[3. ScholarGate AI Suite](ScholarGate-AI-Suite)**: Panduan lengkap asisten AI copilot, scraper Instagram mandiri, generator berita, dan chatbot RAG.
 4. **[4. Arsitektur Sistem](Architecture-and-Design)**: Penjelasan layer arsitektur, traffic flow, dan desain modular monolith.
 5. **[5. Panduan Pembuatan Plugin](Plugin-Development)**: Tutorial membuat add-on mandiri dengan Action & Filter hooks.
-6. **[6. Optimasi SEO, AEO & GEO](SEO-AEO-GEO-Optimization)**: Optimasi Google Search Console, AI search engine, dan schema data.
-7. **[7. Keamanan & RBAC](Security-Policy-and-RBAC)**: Autentikasi Sanctum, Socialite OIDC, dan mitigasi risiko.
-8. **[8. Cloud Storage & Backup](Cloud-Storage-and-Backups)**: Panduan setup Cloudflare R2 dan strategi backup ganda.
-9. **[9. Deployment & Produksi](Deployment-and-Production)**: Panduan deploy ke cPanel, Hostinger, atau VPS Ubuntu.
-10. **[10. FAQ & Troubleshooting](Troubleshooting-and-FAQ)**: Solusi atas pertanyaan dan kendala teknis yang sering ditemui.
-11. **[11. Kontak & Dukungan](Contact-and-Support)**: Saluran komunikasi pengembang, pelaporan bug, dan kolaborasi.
+6. **[6. Panduan Pembuatan Tema](Panduan-Pembuatan-Tema)**: Tutorial membuat tema kustom, manifes theme.json, dan slot `<HookSlot />`.
+7. **[7. Optimasi SEO, AEO & GEO](SEO-AEO-GEO-Optimization)**: Optimasi Google Search Console, AI search engine, dan schema data.
+8. **[8. Keamanan & RBAC](Security-Policy-and-RBAC)**: Autentikasi Sanctum, Socialite OIDC, dan mitigasi risiko.
+9. **[9. Cloud Storage & Backup](Cloud-Storage-and-Backups)**: Panduan setup Cloudflare R2 dan strategi backup ganda.
+10. **[10. Deployment & Produksi](Deployment-and-Production)**: Panduan deploy ke cPanel, Hostinger, atau VPS Ubuntu.
+11. **[11. FAQ & Troubleshooting](Troubleshooting-and-FAQ)**: Solusi atas pertanyaan dan kendala teknis yang sering ditemui.
+12. **[12. Kontak & Dukungan](Contact-and-Support)**: Saluran komunikasi pengembang, pelaporan bug, dan kolaborasi.
